@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | ADANE CHEMIST LIMITED</title>
+  <meta name="description" content="Contact Adane Chemist Limited. Call, WhatsApp or visit us for advice on your health and wellness needs.">
+  <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">ADANE CHEMIST LIMITED</a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="index.html#about">About</a>
+        <a href="contact.html#contact" aria-current="page">Contact us</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="View cart">🛒cart
+        <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head section-alt">
+      <div class="container">
+        <p class="eyebrow">Get in touch</p>
+        <h1>Contact us</h1>
+        <p class="lead">Questions about a product or your health needs? Call, WhatsApp or visit us and our team will be glad to help.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+
+        <div class="contact-info">
+          <div class="info-card">
+            <h3>Call us</h3>
+            <p><a href="tel:+2330530960740">+233 0530960740</a></p>
+          </div>
+          <div class="info-card">
+            <h3>WhatsApp</h3>
+            <p><a href="https://wa.me/2330530960740" target="_blank" rel="noopener">Chat with us on WhatsApp</a></p>
+          </div>
+          <div class="info-card">
+            <h3>Visit us</h3>
+            <p><a href="https://share.google/KD8VetI7iETpzR1aM" target="_blank" rel="noopener">Achiaman, Amasaman</a></p>
+          </div>
+          <div class="info-card">
+            <h3>24/7 hours</h3>
+            <p>Open 24 hours</p>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <h2>Send us a message</h2>
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel">
+
+          <label for="message">How can we help?</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn btn-block">Send on WhatsApp</button>
+          <p class="form-note">Your message opens in WhatsApp so you can send it to us directly.</p>
+        </form>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Adane Chemist Limited. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Total</span><strong id="cart-total">GH₵0.00</strong></div>
+      <button class="btn btn-block" data-checkout>Checkout</button>
+    </div>
+  </aside>
+
+  <script src="product.js"></script>
+  <script src="cart.js"></script>
+    <script src="contact.js"></script>
+
+</body>
+</html>

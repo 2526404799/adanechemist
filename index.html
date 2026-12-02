@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADANE CHEMIST LIMITED:best online pharmacy</title>
+    <meta name="Description" content=" thoughtfully made homeware for the kitchen,living room, bath and garden.">
+    <link rel="stylesheet" href="shop.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+          <a href="index.html" class="logo"><span class="logo-circle"><img src="images/logo.jpeg" alt="Adane Chemist Limited Logo"> </span><span>Adane Chemist Limited</span>
+</a>
+            <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+              <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+             <a href="index.html#about">About</a>
+             <a href="contact.html">Contact us</a>
+            </nav>
+            <button class="Cart-btn" data-cart-open aria-label="View cart">🛒
+                <span class="badge" data-cart-count>0</span>
+            </button>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                   <p class="eyebrow">Adane Chemist Limited</p>
+<h1>Your health, our priority.</h1>
+<p class="lead">Vitamins, supplements and everyday wellness products, chosen with your health in mind.</p>
+<div class="hero-actions">
+  <a href="shop.html" class="btn">Shop now</a>
+  <a href="#featured" class="btn btn-ghost">See bestsellers</a>
+</div>
+</div>
+ <div class="hero-image fade-in">
+      <img src="images/adane.jpeg.jpeg" alt="ADANE CHEMIST">
+        <div class="social-links">
+            <a href="https://www.linkedin.com/company/adanechemist/?lipi=urn%3Ali%3Apage%3Ap_mwlite_search_srp_all%3Bm7vNZYapTzWWdu3VOHu5MQ%3D%3D" aria-label="github"><i class="fab fa-linkedin"></i> </a>
+            <a href="https://www.instagram.com/adane_chemist_ltd_?gwpx=MXU4a241bDJ4NTh3dQ==" aria-label="github"><i class="fab fa-instagram"></i> </a>
+             <a href="https://www.tiktok.com/@adanechemistltd?_r=1&_t=ZS-9BtyJDGodC1" aria-label="github"><i class="fab fa-tiktok"></i> </a> 
+           </div>
+    </div>
+                <div class="hero-art" aria-hidden="true">
+                    <div class="blob-1"></div>
+                    <div class="blob-2"></div>
+                    <div class="blob-3"></div>
+
+                </div>
+            </div>
+        </section>
+        <section class="perks">
+            <div class="container perks-grid">
+                <div><strong>Free delivery</strong><span> on orders over GH₵500</span></div>
+<div><strong>Genuine products</strong><span> Sourced from trusted suppliers</span></div>
+<div><strong>Expert advice</strong><span> Ask our pharmacists anything</span></div>
+            </div>
+        </section>
+<section class="section section-alt" id="featured">
+            <div class="container">
+                <div class="section-head">
+                    <h2>bestsellers</h2>
+                    <a href="shop.html" class="link">View all →</a>
+                </div>
+                <div class="grid" id="featured-grid">
+                    <!-- Products will be dynamically inserted here -->
+                </div>
+            </div>
+        </section>
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Shop by health need</h2>
+                </div>
+                <div class="category-grid" id="category-grid">
+                    <!-- Health categories will be dynamically inserted here -->
+                </div>
+            </div>
+            <section class="section" id="about">
+                <div class="container about">
+                    <h2>About Us</h2>
+                    <p2>Your Health, Our Priority. Adane Chemist Limited is your trusted community pharmacy. We provide genuine medicines, health products, and expert advice you can rely on. From everyday essentials to prescriptions, our friendly team is here to guide you and give you the right care — because your health always comes first.</p2>
+               </div>
+            </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+              <!-- BMI CALCULATOR - IN FOOTER -->
+    <div class="bmi-box">
+      <a href="bmi.html" class="bmi-link">CHECK YOUR BMI</a>
+        <p>&copy; <span id="year"></span> ADANE CHEMIST LIMITED. All rights are reserved.</p>
+       </div>
+    </footer>
+    <!--step 7: the cart drawer goes here-->
+    <!-- Cart drawer -->
+<div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+  <div class="cart-head">
+    <h2>Your cart</h2>
+    <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+  </div>
+  <ul class="cart-items" id="cart-items"></ul>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><strong id="cart-total">GH₵0.00</strong></div>
+    <button class="btn btn-block" data-checkout>Checkout</button>
+  </div>
+</aside>
+    <!--step 8: the script tag goes here-->
+    <script src="product.js"></script>
+    <script src="cart.js"></script>
+    <script src="home.js"></script>
+    <script src="bmi.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>
