@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator-ADANE CHEMIST LIMITED</title>
+    <link rel="stylesheet" href="bmi.css">
+</head>
+<body>
+    <!--bmi = weight/(height * height)-->
+    <div class="container">
+        <h1> BMI CALCULATOR</h1>
+        <div class="input-group">
+            <label for="weight">Weight (kg):</label>
+            <input type="number" id="weight" placeholder="enter your weight in kg">
+</div>
+             <div class="input-group">
+              <label for="Height">Height (cm):</label>
+            <input type="number" id="height" placeholder="enter your height in cm">
+        </div>
+    <button onclick="calculateBMI()">calculate BMI</button>
+    <div id="result"></div>
+    </div>
+    <script src="bmi.js"></script>
+</body>
+</html>
